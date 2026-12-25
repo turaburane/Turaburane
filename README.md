@@ -1,16 +1,19 @@
-## Hi there 👋
+# Turaburane - Social Media & Messaging App
 
-<!--
-**turaburane/Turaburane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Turaburane** is a real-time social media and messaging application built by [IT Bonheur](https://itbonheur.vercel.app/). Connect with friends, send instant private or group messages, and share stories seamlessly.
 
-Here are some ideas to get you started:
+## 📱 Download for Android (Official APK)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Get the latest version of the Turaburane Android app directly from our official GitHub Releases:
+
+👉 **[Download Turaburane APK (Latest Release)](https://github.com/turaburane/Turaburane/releases/tag/v1.0.0)**
+
+### Installation Instructions:
+1. Tap the download link above and select the `.apk` file under **Assets**.
+2. Open the downloaded file on your Android device.
+3. If prompted, enable **"Install from Unknown Sources"** in your phone settings to complete the setup.
+
+### Key Features:
+* **Instant Messaging:** Fast one-on-one private chats and group conversations.
+* **Stories & Posts:** Share updates, photos, and stories with your network.
+* **Real-Time Notifications:** Stay updated with instant alerts.
